@@ -4,6 +4,8 @@ bmewburn.vscode-intelephense-client
 BracketPairColorDLW.bracket-pair-color-dlw
 ContractorNesamani.dark-gt-theme
 dbaeumer.vscode-eslint
+Dart-Code.flutter
+Dart-Code.dart-code
 DotJoshJohnson.xml
 ecmel.vscode-html-css
 esbenp.prettier-vscode
