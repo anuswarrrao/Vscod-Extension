@@ -1,3 +1,5 @@
+github.vscode-github-actions
+GitHub.vscode-pull-request-github
 akhail.save-typing
 AndersEAndersen.html-class-suggestions
 bmewburn.vscode-intelephense-client
@@ -17,7 +19,6 @@ hwencc.html-tag-wrapper
 kisstkondoros.vscode-gutter-preview
 mathematic.vscode-pdf
 mechatroner.rainbow-csv
-Meezilla.json
 ms-python.autopep8
 ms-python.debugpy
 ms-python.python
@@ -29,18 +30,14 @@ oderwat.indent-rainbow
 phplasma.csv-to-table
 PKief.material-icon-theme
 pranaygp.vscode-css-peek
-redhat.vscode-xml
 redhat.vscode-yaml
 ritwickdey.LiveServer
 sandipchitale.vscode-breadcrumbs-alt
 sissel.json-script-tag
-tejasvi.rainbow-brackets-2
-tomoki1207.pdf
 Tyriar.lorem-ipsum
 usernamehw.errorlens
 vincaslt.highlight-matching-tag
 xabikos.JavaScriptSnippets
 xdebug.php-debug
 yzhang.markdown-all-in-one
-ZainChen.json
 Zignd.html-css-class-completion
